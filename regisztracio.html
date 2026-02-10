@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Kovács Csaba">
+    <title>Regisztáció</title>
+    <link rel="stylesheet" href="megjelenes.css">
+</head>
+<body>
+    <form action="feldolgoz.php" method="post">
+        <fieldset id="reg">
+            <legend>Regisztáció</legend>
+            <div>
+                <label for="fnev">felhaszálónév <span>*</span></label>
+                <input type="text" name="fnev" id="fnev" value="csak ékezetmentes betűk" required maxlength="100">
+            </div>
+            <div>
+                <label for="jsz">Jelszó<span>*</span></label>
+                <input type="password" name="jsz" id="jsz" placeholder="min. 3 karakter" required maxlength="100" min="3">
+            </div>
+            <div>
+                <label for="ecim">E-mail cím<span>*</span></label>
+                <input type="email" name="ecim" id="ecim" placeholder="vmo@vmi.hu" required maxlength="100">
+            </div>
+        </fieldset>
+        
+        <fieldset>
+            <legend>születés</legend>
+            <div>
+                <label for="szdatum">születési dátum</label>
+                <select name="szdatum" id="ev">
+                    <option value="2000" selected name="v1" id="v1">2000</option>
+                    <option value="2026"  name="v2" id="v2">2026</option>
+                    <option value="2025"  name="v3" id="v3">2025</option>
+                    <option value="1986"  name="v4" id="v4">1986</option>
+                    <option value="1900"  name="v5" id="v5">1900</option>
+                </select>
+                <label for="szhonap">születési hónap</label>
+                <select name="szhonap" id="honap">
+                    <option value="januar" selected name="h1" id="h1">Január</option>
+                    <option value="febuar"  name="h2" id="h2">Febuár</option>
+                    <option value="marcius" name="h3" id="h3">Március</option>
+                </select>
+                <label for="sznap">születési nap</label>
+                <select name="szhonap" id="honap">
+                    <option value="egy" selected name="n1" id="n1">1</option>
+                    <option value="febuar"  name="n2" id="n2">2</option>
+                    <option value="marcius" name="n3" id="n3">3</option>
+                </select>
+            </div>
+            <fieldset>
+                <legend>személyes</legend>
+                <div>
+                    <div>
+                        <input type="checkbox" name="nyelv" id="nyelv" value="angol" checked>
+                        <label for="ny1">angol</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" name="nyelv" id="nyelv2" value="német">
+                        <label for="ny2">német</label>
+                    </div>
+                </div>
+                <div>
+                    <div>
+                        <div>
+                            <input type="radio" name="szak" id="szak1" value="szf" checked>
+                            <label for="szak">szoftverfejlesztő</label>
+                        </div>
+                    </div>
+                    <div>
+                        <div>
+                            <input type="radio" name="szak" id="szak2" value="iru">
+                            <label for="szak">rendszergazda</label>
+                        </div>
+                    </div>
+                    <div>
+                        <div>
+                            <input type="radio" name="szak" id="szak3" value="e">
+                            <label for="szak">egyéb</label>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div>
+                        <input type="radio" name="neme" id="no" value="no" >
+                        <label for="neme">Nő</label>
+                    </div>
+                    <div>
+                        <input type="radio" name="neme" id="ferfi" value="ferfi"checked>
+                        <label for="neme">Férfi</label>
+                    </div>
+                </div>
+            </fieldset>
+        </fieldset>
+      
+        <input type="sumbit" name="kuld" id="kuld" value="Regisztáció">
+</form>
+</body>
+</html>
